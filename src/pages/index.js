@@ -14,6 +14,8 @@ function HomepageHeader() {
       <div className="container">
         <h1 className="hero__title">{siteConfig.title}</h1>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
+        <iframe width="760" height="415" src="https://odysee.com/$/embed/@TheLongboardHive:d/how-i-got-rich-skateboarding-skatehive:a?r=6CdULwobgTDPf6FTjLK9oWLTPPBmW3kj" allowfullscreen></iframe>  
+          
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
