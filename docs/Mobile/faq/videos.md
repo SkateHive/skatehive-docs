@@ -13,7 +13,7 @@ sidebar_position: 4
 5. Tap **Upload** — processing happens in the background
 6. You'll be notified when it's ready to publish
 
-Videos are automatically transcoded and uploaded to **IPFS** via the Skatehive infrastructure.
+Videos are automatically transcoded and uploaded to **IPFS** via the Skatehive infrastructure (our own IPFS node).
 
 ---
 
@@ -27,7 +27,7 @@ Video transcoding depends on file size and your connection. Typical times:
 
 Keep the app open during upload. For large files, use **WiFi** — mobile data may time out.
 
-The app sends your video to a processing server that transcodes it to H.264 and pins it to IPFS. The system has three servers in failover order (Mac Mini M4 → Oracle Cloud → Raspberry Pi), so processing time can vary depending on which server is handling your upload.
+The app sends your video to a processing server that transcodes it to H.264 and pins it to IPFS. The system has three servers in failover order (Skatehive main server → Mac Mini M4 → Oracle Cloud), so processing time can vary depending on which server is handling your upload.
 
 ---
 

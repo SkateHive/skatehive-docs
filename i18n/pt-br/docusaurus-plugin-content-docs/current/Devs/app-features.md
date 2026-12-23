@@ -93,7 +93,7 @@ Skatehive funciona como um miniapp nativo Farcaster com detecção inteligente d
 
 ## Infraestrutura de Upload de Mídia
 
-A plataforma utiliza uma abordagem híbrida para hospedagem de mídia: serviço Hive Images para uploads padrão, e nosso endpoint IPFS dedicado (ipfs.skatehive.app) para posts de magazine e vídeos. Nosso plano Pinata Basic ($20/mês) garante performance ótima de carregamento de vídeo, mas gateways públicos também funcionarão. Planos futuros incluem reintegrar funcionalidade 3Speak como implementado anteriormente.
+A plataforma utiliza uma abordagem híbrida para hospedagem de mídia: serviço Hive Images para uploads padrão, e nosso endpoint IPFS dedicado (ipfs.skatehive.app) para posts de magazine e vídeos. Os vídeos ficam pinados no nosso próprio nó IPFS, servidos por ipfs.skatehive.app para carregar rápido, mas gateways públicos também funcionarão. Planos futuros incluem reintegrar funcionalidade 3Speak como implementado anteriormente.
 
 ![Image](https://ipfs.skatehive.app/ipfs/QmP3Vfq8aWadEKj4xQJwj2fJc2azrZdXD2DxuFM8HpMDco)
 

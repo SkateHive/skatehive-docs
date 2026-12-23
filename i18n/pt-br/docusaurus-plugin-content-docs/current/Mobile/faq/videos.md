@@ -27,7 +27,7 @@ A transcodificação depende do tamanho do arquivo e da sua conexão. Tempos apr
 
 Mantenha o app aberto durante o upload. Para arquivos grandes, use **WiFi** — dados móveis podem expirar.
 
-O app envia seu vídeo para um servidor que transcodifica em H.264 e salva no IPFS. O sistema tem três servidores em failover (Mac Mini M4 → Oracle Cloud → Raspberry Pi), então o tempo pode variar dependendo de qual servidor estiver processando.
+O app envia seu vídeo para um servidor que transcodifica em H.264 e salva no IPFS. O sistema tem três servidores em failover (servidor principal do Skatehive → Mac Mini M4 → Oracle Cloud), então o tempo pode variar dependendo de qual servidor estiver processando.
 
 ---
 

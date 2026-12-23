@@ -71,15 +71,15 @@ Tanto o app mobile quanto o web app usam a mesma infraestrutura de transcodifica
 
 1. Seu vídeo é enviado cru (sem compressão no cliente)
 2. Um servidor transcodifica para H.264/MP4 usando FFmpeg
-3. O resultado é salvo no IPFS e o link é retornado
+3. O resultado é salvo no IPFS, no nó próprio do Skatehive, e o link é retornado
 
 O sistema roda três servidores em failover para confiabilidade:
 
 | Prioridade | Servidor | Observações |
 |---|---|---|
-| 1 | Mac Mini M4 | Principal — mais rápido |
-| 2 | Oracle Cloud | Fallback |
-| 3 | Raspberry Pi | Último recurso — mais lento (ARM) |
+| 1 | Servidor principal do Skatehive | Principal |
+| 2 | Mac Mini M4 | Fallback — rápido |
+| 3 | Oracle Cloud | Último recurso — mais lento |
 
 ---
 

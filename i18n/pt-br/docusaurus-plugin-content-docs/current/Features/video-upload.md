@@ -57,9 +57,9 @@ Assista seu upload em tempo real:
 Use o endpoint da API:
 
 ```bash
-curl -X POST https://oracle-api.skatehive.app/upload \
-  -F "file=@seu-video.mp4" \
-  -F "username=seunome"
+curl -X POST https://transcode.skatehive.app/transcode \
+  -F "video=@seu-video.mp4" \
+  -F "creator=seunome"
 ```
 
 Resposta inclui URL IPFS.

@@ -77,7 +77,7 @@ Um servidor que fornece acesso à API da blockchain HIVE. O app consulta vários
 ## I
 
 **IPFS (InterPlanetary File System)**
-Uma rede de armazenamento descentralizada onde os arquivos são endereçados pelo seu conteúdo (CID) em vez de uma localização de servidor. Todos os vídeos enviados ao Skatehive são armazenados no IPFS via Pinata.
+Uma rede de armazenamento descentralizada onde os arquivos são endereçados pelo seu conteúdo (CID) em vez de uma localização de servidor. Todos os vídeos enviados ao Skatehive são armazenados no IPFS pelo nó IPFS próprio do Skatehive.
 
 ---
 
@@ -110,8 +110,8 @@ A chave HIVE mais poderosa — pode substituir todas as outras chaves e controla
 **Janela de Pagamento**
 O período de 7 dias após a publicação durante o qual um post acumula recompensas de upvote. Após 7 dias, as recompensas são distribuídas e o post não pode mais ganhar com votos.
 
-**Pinata**
-O serviço de pinning de IPFS usado pelo Skatehive. O Pinata garante que seu conteúdo permaneça disponível no IPFS mantendo-o "pinado" — ou seja, não será removido pela rede.
+**Pinning**
+Manter um arquivo "pinado" no IPFS para que ele continue disponível e não seja removido pela rede. O Skatehive pina todo upload no seu próprio nó IPFS (gateway: ipfs.skatehive.app).
 
 **Posting Key**
 A chave privada HIVE usada para ações sociais: postar, votar, comentar e seguir. É a única chave que o app Skatehive precisa.

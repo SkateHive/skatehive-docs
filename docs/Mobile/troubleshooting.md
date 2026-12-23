@@ -106,7 +106,7 @@ The transcoder uses H.264 with adaptive quality settings. Very long videos (over
 
 ### Video plays fine for me but others say it won't load
 
-IPFS propagation can take a few minutes. The video is pinned via Pinata but may not be cached on all gateways immediately. Ask them to try again after 5–10 minutes.
+IPFS propagation can take a few minutes. The video is pinned on Skatehive's own IPFS node but may not be cached on all gateways immediately. Ask them to try again after 5–10 minutes.
 
 ---
 

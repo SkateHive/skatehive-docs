@@ -263,7 +263,7 @@ R: **Hive:** Você fica com sua cripto (estenda prazo ou reposte)
 Para desenvolvedores:
 
 - **Indexador Hive:** Posts com tags `skatehive` + `bounty`
-- **API POIDH:** [skatehive-api.vercel.app](https://skatehive-api.vercel.app)
+- **API POIDH:** [api.skatehive.app](https://api.skatehive.app)
 - **Chains Suportadas:** Base (8453), Arbitrum (42161)
 - **GitHub:** [github.com/skatehive/skatehive](https://github.com/skatehive/skatehive)
 

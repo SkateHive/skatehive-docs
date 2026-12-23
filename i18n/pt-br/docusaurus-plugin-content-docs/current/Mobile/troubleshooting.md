@@ -106,7 +106,7 @@ O transcodificador usa H.264 com configurações de qualidade adaptativa. Vídeo
 
 ### Vídeo roda bem para mim mas outros dizem que não carrega
 
-A propagação do IPFS pode levar alguns minutos. O vídeo está salvo via Pinata mas pode não estar em cache em todos os gateways imediatamente. Peça para tentarem novamente após 5–10 minutos.
+A propagação do IPFS pode levar alguns minutos. O vídeo está salvo no nó IPFS próprio do Skatehive mas pode não estar em cache em todos os gateways imediatamente. Peça para tentarem novamente após 5–10 minutos.
 
 ---
 

@@ -71,15 +71,15 @@ Both the mobile app and the web app use the same video transcoding infrastructur
 
 1. Your video is uploaded raw (no client-side compression)
 2. A server transcodes it to H.264/MP4 using FFmpeg
-3. The result is pinned to IPFS and the link is returned
+3. The result is pinned to IPFS on Skatehive's own node and the link is returned
 
 The system runs three servers in failover order for reliability:
 
 | Priority | Server | Notes |
 |---|---|---|
-| 1 | Mac Mini M4 | Primary — fastest |
-| 2 | Oracle Cloud | Fallback |
-| 3 | Raspberry Pi | Last resort — slower (ARM) |
+| 1 | Skatehive main server | Primary |
+| 2 | Mac Mini M4 | Fallback — fast |
+| 3 | Oracle Cloud | Last resort — slower |
 
 ---
 
