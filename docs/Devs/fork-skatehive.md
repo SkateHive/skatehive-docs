@@ -85,7 +85,7 @@ Add these to `.env.local` as needed:
 - `VIP_PEPPER`, `JWT_SECRET`
 ### Email / SMTP
 - `EMAIL_USER`, `EMAIL_PASS`, `EMAIL_RECOVERYACC`
-### IPFS / Pinata
-- `PINATA_JWT`
+### IPFS pinning
+- `PINATA_JWT` (and `PINATA_API_URL` if your pinning service isn't Pinata itself). Skatehive keeps these Pinata-style names but points them at its own Pinata-compatible pinning service on its IPFS node; a fork can use Pinata or any compatible service.
 See `.env.local.example` for the complete list of optional variables.
 EOF

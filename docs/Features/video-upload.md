@@ -57,9 +57,9 @@ Watch your upload in real-time:
 Use the API endpoint:
 
 ```bash
-curl -X POST https://oracle-api.skatehive.app/upload \
-  -F "file=@your-video.mp4" \
-  -F "username=yourname"
+curl -X POST https://transcode.skatehive.app/transcode \
+  -F "video=@your-video.mp4" \
+  -F "creator=yourname"
 ```
 
 Response includes IPFS URL.
@@ -95,7 +95,7 @@ Thumbnails auto-generated at 50% mark. Use in post previews.
 
 ### Multiple Servers
 
-Skatehive runs redundant servers with automatic failover. If one is down, another handles your upload seamlessly.
+Skatehive runs its own video servers with automatic failover. Our main server handles uploads first; if it is down or busy, a backup takes over seamlessly. Videos are stored on our own IPFS node.
 
 ---
 

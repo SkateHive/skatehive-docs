@@ -263,7 +263,7 @@ R: **Hive:** Osigala ne crypto yo (golola deadline oba post nate)
 Ku ba-developer:
 
 - **Indexer ya Hive:** Posts n'ebbanja `skatehive` + `bounty`
-- **API ya POIDH:** [skatehive-api.vercel.app](https://skatehive-api.vercel.app)
+- **API ya POIDH:** [api.skatehive.app](https://api.skatehive.app)
 - **Chains Eziwagidwa:** Base (8453), Arbitrum (42161)
 - **GitHub:** [github.com/skatehive/skatehive](https://github.com/skatehive/skatehive)
 
